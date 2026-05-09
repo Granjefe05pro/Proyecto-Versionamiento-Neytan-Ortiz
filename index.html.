@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UFF-8">
+    <title>Mi Perfil Personal</title>
+</head>
+<body>
+
+    <!-- Seccion 1: Informacion Personal -->
+    <h1>Hola, mi nombre es Neytan</h1>
+    <p>Soy estudiante de Desarrollo de Aplicaciones Moviles e Emprendimiento y este el proyecto de versionamiento.</p>
+
+    <hr>
+
+   <!-- Seccion 2: Imagen -->
+   <h2> Mi Foto Favorita es</h2>
+   <!__ Cambia la URL de abajo por el link de una imagen real -->
+   <img src="https://share.google/LQhtde3rPXpc6rhJY" alt=Imagen de perfil" width="200">
+
+   <hr>
+
+  <!-- Seccion 3: Pasatiempos o Gustos -->
+  <h3>Mis Gustos y Pasatiempos</h3>
+  <ul>
+    <li>Me encanta Green Day</li>
+    <li>Amo la programacion, pero cuesta demasiado y me distraigo haciendo otras cosas</li>
+    <li>Tocar guitarra</li>
+    <li>Amo el Futboll y el Taekwondo</li>
+    <li>Amo la musica</li>
+    <li>Soy Saprissista</li>
+  </ul>
+  
+</body>  
+</html>  
